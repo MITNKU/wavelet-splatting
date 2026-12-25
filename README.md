@@ -64,7 +64,9 @@ bash scripts/train_single.sh
 
 ## License
 
-WIPES-authored code is released under the [MIT License](LICENSE). Please see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream licensing notes, including the MIT-licensed GaussianImage components and the non-commercial research/evaluation license that applies to affected `gaussian-splatting` components used by `wipes_splatting`.
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+WIPES-authored code is released under the [MIT + No Capture License (MITNC-1.1)](LICENSE) (`LicenseRef-MITNC-1.1`, source-available, not OSI Open Source). Please see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream licensing notes, including the MIT-licensed GaussianImage components and the non-commercial research/evaluation license that applies to affected `gaussian-splatting` components used by `wipes_splatting`.
 
 ## Citation
 ```BibTeX

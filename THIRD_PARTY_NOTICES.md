@@ -1,12 +1,12 @@
 # Third-Party Notices
 
-This repository contains WIPES-authored code and code derived from or built on third-party research codebases. The root [MIT License](LICENSE) applies to WIPES-authored code unless a file or directory states otherwise. It does not relicense third-party components.
+This repository contains WIPES-authored code and code derived from or built on third-party research codebases. The root [MIT + No Capture License (MITNC-1.1)](LICENSE) (`LicenseRef-MITNC-1.1`, source-available, not OSI Open Source) applies to WIPES-authored code unless a file or directory states otherwise. It does not relicense third-party components.
 
 ## WIPES-authored code
 
-Unless otherwise noted, WIPES-authored code is licensed under the MIT License.
+Unless otherwise noted, WIPES-authored code is licensed under the MIT + No Capture License (MITNC-1.1).
 
-Copyright (c) 2025 Wenhao Zhang
+Copyright (c) 2025-2026 Wenhao Zhang
 
 ## GaussianImage
 
